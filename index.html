@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="app.js"></script>
+</head>
+<body>
+
+
+<nav>
+  <a class="nav-logo" href="#" onclick="showPage('home')">
+    <div class="logo-circle">W</div>
+    <span>WE</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" class="active" id="nav-home" onclick="showPage('home')">🏠 Home</a></li>
+    <li><a href="#" id="nav-tracker" onclick="showPage('tracker')">📅 Tracker</a></li>
+    <li><a href="#" id="nav-quiz" onclick="showPage('quiz')">📋 PCOD Check</a></li>
+    <li><a href="#" id="nav-results" onclick="showPage('results')">📊 Results</a></li>
+    <li><a href="#" id="nav-tips" onclick="showPage('tips')">💡 Health Tips</a></li>
+    <li><a href="#" id="nav-reminders" onclick="showPage('reminders')">🔔 Reminders</a></li>
+  </ul>
+</nav>
+
+
+<div class="page active" id="page-home">
+
+ 
+  <div class="hero">
+    <div class="hero-floats">
+      <div class="float-icon" style="top:10%;left:5%;animation-delay:0s">🌸</div>
+      <div class="float-icon" style="top:20%;right:8%;animation-delay:1s">💕</div>
+      <div class="float-icon" style="bottom:25%;left:10%;animation-delay:2s">🌺</div>
+      <div class="float-icon" style="bottom:15%;right:6%;animation-delay:0.5s">✨</div>
+      <div class="float-icon" style="top:50%;left:2%;animation-delay:1.5s">🩷</div>
+      <div class="float-icon" style="top:35%;right:3%;animation-delay:2.5s">🌷</div>
+    </div>
+    <div class="hero-badge">✨ Smart Women's Health Companion</div>
+    <h1>WE – Your Smart Period Tracker<br>& PCOD Risk Detector</h1>
+    <p>Track your cycle, detect irregular patterns, assess PCOD risk, and receive personalised health tips — all in one place. Your health, your awareness.</p>
+    <div class="hero-buttons">
+      <button class="btn btn-white" onclick="showPage('tracker')">📅 Start Tracking</button>
+      <button class="btn btn-outline-white" onclick="showPage('quiz')">🩺 Check PCOD Risk</button>
+    </div>
+  </div>
+
+  
+  <div style="background:white;padding:30px 40px;box-shadow:0 2px 20px rgba(0,0,0,0.05);">
+    <div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center;">
+      <div>
+        <div style="font-size:32px;font-weight:800;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">1 in 5</div>
+        <div style="font-size:13px;color:var(--text-light);margin-top:4px;">Women have PCOD worldwide</div>
+      </div>
+      <div>
+        <div style="font-size:32px;font-weight:800;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">70%</div>
+        <div style="font-size:13px;color:var(--text-light);margin-top:4px;">Cases go undiagnosed</div>
+      </div>
+      <div>
+        <div style="font-size:32px;font-weight:800;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">21–35</div>
+        <div style="font-size:13px;color:var(--text-light);margin-top:4px;">Days = normal cycle range</div>
+      </div>
+      <div>
+        <div style="font-size:32px;font-weight:800;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">Early</div>
+        <div style="font-size:13px;color:var(--text-light);margin-top:4px;">Detection = Better health</div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="section">
+    <div class="section-title">
+      <h2>Everything You Need</h2>
+      <p>A comprehensive smart health companion designed for women</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card" onclick="showPage('tracker')">
+        <div class="feature-icon">📅</div>
+        <h3>Period Tracking Calendar</h3>
+        <p>Log your period dates, visualise your cycle, and get predictions for upcoming periods and fertile windows.</p>
+      </div>
+      <div class="feature-card" onclick="showPage('quiz')">
+        <div class="feature-icon">📋</div>
+        <h3>PCOD Risk Questionnaire</h3>
+        <p>Answer 8 clinically-inspired questions about symptoms. Our scoring algorithm calculates your personalised risk level.</p>
+      </div>
+      <div class="feature-card" onclick="showPage('results')">
+        <div class="feature-icon">📊</div>
+        <h3>Probability Score</h3>
+        <p>Get a clear Low / Moderate / High risk percentage with a visual score circle and detailed breakdown.</p>
+      </div>
+      <div class="feature-card" onclick="showPage('tracker')">
+        <div class="feature-icon">🔄</div>
+        <h3>Cycle Analysis</h3>
+        <p>Automatically detects whether your cycle is regular (21–35 days) or irregular, and flags potential risk factors.</p>
+      </div>
+      <div class="feature-card" onclick="showPage('tips')">
+        <div class="feature-icon">💡</div>
+        <h3>Health Tips & Guidance</h3>
+        <p>Personalised lifestyle recommendations, diet advice, exercise tips, and guidance on when to see a doctor.</p>
+      </div>
+      <div class="feature-card" onclick="showPage('reminders')">
+        <div class="feature-icon">🔔</div>
+        <h3>Smart Reminders</h3>
+        <p>Never miss tracking! Set reminders for expected period dates, fertile windows, and health check-ups.</p>
+      </div>
+    </div>
+  </div>
+
+  
+  <div style="background:var(--gradient-soft);padding:60px 40px;">
+    <div style="max-width:900px;margin:0 auto;">
+      <div class="section-title">
+        <h2>How It Works</h2>
+        <p>Simple, smart, and empowering — in just 4 steps</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;text-align:center;">
+        <div>
+          <div style="width:64px;height:64px;background:var(--gradient);border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:white;font-size:24px;font-weight:800;">1</div>
+          <h4 style="font-weight:600;margin-bottom:8px;">Log Period Dates</h4>
+          <p style="font-size:13px;color:var(--text-light);">Click dates on the calendar to log your period start and end days</p>
+        </div>
+        <div>
+          <div style="width:64px;height:64px;background:var(--gradient);border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:white;font-size:24px;font-weight:800;">2</div>
+          <h4 style="font-weight:600;margin-bottom:8px;">Analyse Your Cycle</h4>
+          <p style="font-size:13px;color:var(--text-light);">App detects cycle length and checks for irregular patterns automatically</p>
+        </div>
+        <div>
+          <div style="width:64px;height:64px;background:var(--gradient);border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:white;font-size:24px;font-weight:800;">3</div>
+          <h4 style="font-weight:600;margin-bottom:8px;">Answer Questions</h4>
+          <p style="font-size:13px;color:var(--text-light);">Complete the PCOD questionnaire about weight, acne, hair growth, mood and more</p>
+        </div>
+        <div>
+          <div style="width:64px;height:64px;background:var(--gradient);border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;color:white;font-size:24px;font-weight:800;">4</div>
+          <h4 style="font-weight:600;margin-bottom:8px;">Get Your Risk Score</h4>
+          <p style="font-size:13px;color:var(--text-light);">Receive a personalised PCOD probability score with tailored health advice</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="team-section">
+    <div class="section-title">
+      <h2>Meet the Team</h2>
+      <p>Built with ❤️ by three passionate creators</p>
+    </div>
+    <div class="team-cards">
+      <div class="team-card">
+        <div class="team-avatar">S</div>
+        <h4>Shreya</h4>
+        <p></p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">S</div>
+        <h4>Shruthi</h4>
+        <p></p>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">S</div>
+        <h4>Soumya</h4>
+        <p></p>
+      </div>
+    </div>
+  </div>
+
+  <div style="text-align:center;padding:60px 40px;background:white;">
+    <h2 style="font-size:30px;font-weight:700;margin-bottom:12px;">Ready to take control of your health?</h2>
+    <p style="color:var(--text-light);margin-bottom:28px;font-size:15px;">Early detection leads to better outcomes. Start tracking today.</p>
+    <button class="btn btn-primary" onclick="showPage('tracker')" style="font-size:16px;padding:16px 40px;">🌸 Start Your Journey</button>
+  </div>
+
+</div>
+
+
+
+
+<div class="page" id="page-tracker">
+  <div class="tracker-container">
+    <div class="tracker-header">
+      <h2>📅 Period Tracking Calendar</h2>
+      <p style="color:var(--text-light)">Log your period dates and track your cycle patterns</p>
+    </div>
+
+    
+    <div id="cycle-status-banner" style="text-align:center;margin-bottom:24px;">
+      <span class="cycle-status insufficient" id="cycle-status-badge">⏳ Log at least 2 periods for cycle analysis</span>
+    </div>
+
+    
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-cycle-length">--</div>
+        <div class="stat-label">Avg Cycle Length (days)</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-value" id="stat-period-length">--</div>
+        <div class="stat-label">Avg Period Duration</div>
+      </div>
+      <div class="stat-card orange">
+        <div class="stat-value" id="stat-next-period">--</div>
+        <div class="stat-label">Days to Next Period</div>
+      </div>
+      <div class="stat-card purple">
+        <div class="stat-value" id="stat-logged-cycles">0</div>
+        <div class="stat-label">Cycles Logged</div>
+      </div>
+    </div>
+
+   
+    <div class="calendar-card">
+      <div class="calendar-nav">
+        <button class="cal-btn" onclick="prevMonth()">&#8249;</button>
+        <h3 id="cal-month-year">Month Year</h3>
+        <button class="cal-btn" onclick="nextMonth()">&#8250;</button>
+      </div>
+      <div class="calendar-grid" id="calendar-grid"></div>
+      <div class="legend" style="margin-top:20px;">
+        <div class="legend-item"><div class="legend-dot" style="background:var(--gradient)"></div> Period Day</div>
+        <div class="legend-item"><div class="legend-dot" style="background:rgba(233,30,140,0.2);border:1.5px dashed #e91e8c;"></div> Predicted Period</div>
+        <div class="legend-item"><div class="legend-dot" style="background:rgba(76,175,80,0.2);border:1.5px solid #4caf50;"></div> Fertile Window</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#4caf50;"></div> Ovulation Day</div>
+        <div class="legend-item"><div class="legend-dot" style="background:var(--gradient-soft);border:2px solid var(--primary-light);"></div> Today</div>
+      </div>
+    </div>
+
+    
+    <div class="period-input-card">
+      <h3>🩸 Log Period Entry</h3>
+      <div class="input-row">
+        <div class="input-group">
+          <label>Period Start Date</label>
+          <input type="date" id="period-start" />
+        </div>
+        <div class="input-group">
+          <label>Period End Date</label>
+          <input type="date" id="period-end" />
+        </div>
+        <div class="input-group">
+          <label>Flow Intensity</label>
+          <select id="period-flow">
+            <option value="light">💧 Light</option>
+            <option value="normal" selected>🩸 Normal</option>
+            <option value="heavy">🔴 Heavy</option>
+          </select>
+        </div>
+      </div>
+      <div class="input-row">
+        <div class="input-group">
+          <label>Symptoms (select all that apply)</label>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;" id="symptom-checkboxes">
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" value="cramps"> 😣 Cramps</label>
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" value="bloating"> 🫄 Bloating</label>
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" value="headache"> 🤕 Headache</label>
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" value="mood"> 😤 Mood Swings</label>
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" value="acne"> 🔴 Acne</label>
+            <label style="display:flex;align-items:center;gap:6px;font-size:13px;cursor:pointer;"><input type="checkbox" value="fatigue"> 😴 Fatigue</label>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+        <button class="btn btn-primary" onclick="logPeriod()">✅ Log Period</button>
+        <button class="btn btn-secondary" onclick="clearPeriods()">🗑️ Clear All</button>
+        <button class="btn" style="background:#f0e6f5;color:var(--primary);" onclick="showPage('quiz')">📋 Take PCOD Quiz →</button>
+      </div>
+    </div>
+
+    
+    <div class="period-input-card" id="period-history-card" style="display:none;">
+      <h3>📜 Period History</h3>
+      <div id="period-history-list"></div>
+    </div>
+
+    <!-- Cycle Analysis Banner -->
+    <div id="cycle-analysis-banner" style="display:none;"></div>
+
+  </div>
+</div>
+
+
+
+
+<div class="page" id="page-quiz">
+  <div class="quiz-container">
+    <div class="quiz-header">
+      <h2>🩺 PCOD Risk Questionnaire</h2>
+      <p style="color:var(--text-light)">Answer honestly for the most accurate assessment</p>
+    </div>
+
+    <div class="quiz-progress-bar">
+      <div class="quiz-progress-fill" id="quiz-progress" style="width:0%"></div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text-light);margin-bottom:24px;">
+      <span id="quiz-step-label">Question 1 of 8</span>
+      <span id="quiz-pct-label">0% complete</span>
+    </div>
+
+    
+    <div class="question-card active" id="q1">
+      <div class="question-number">Question 1 of 8 · Menstrual Pattern</div>
+      <div class="question-text">Do you frequently miss or skip periods?</div>
+      <div class="question-desc">This includes going more than 35 days between periods, or having fewer than 9 periods per year.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q1', 0, 'Never')"><span class="opt-icon">😊</span><span class="opt-text">Never</span></button>
+        <button class="option-btn" onclick="selectOption('q1', 5, 'Rarely')"><span class="opt-icon">🙂</span><span class="opt-text">Rarely</span></button>
+        <button class="option-btn" onclick="selectOption('q1', 12, 'Sometimes')"><span class="opt-icon">😐</span><span class="opt-text">Sometimes</span></button>
+        <button class="option-btn" onclick="selectOption('q1', 20, 'Often')"><span class="opt-icon">😟</span><span class="opt-text">Often / Always</span></button>
+      </div>
+    </div>
+
+   
+    <div class="question-card" id="q2">
+      <div class="question-number">Question 2 of 8 · Weight</div>
+      <div class="question-text">Have you experienced sudden or unexplained weight gain?</div>
+      <div class="question-desc">Especially around the abdomen/belly area, or difficulty losing weight despite efforts.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q2', 0, 'No weight gain')"><span class="opt-icon">✅</span><span class="opt-text">No weight gain</span></button>
+        <button class="option-btn" onclick="selectOption('q2', 5, 'Slight gain')"><span class="opt-icon">⚖️</span><span class="opt-text">Slight gain</span></button>
+        <button class="option-btn" onclick="selectOption('q2', 10, 'Noticeable gain')"><span class="opt-icon">📈</span><span class="opt-text">Noticeable gain</span></button>
+        <button class="option-btn" onclick="selectOption('q2', 15, 'Significant gain')"><span class="opt-icon">🔴</span><span class="opt-text">Significant / Hard to lose</span></button>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question-card" id="q3">
+      <div class="question-number">Question 3 of 8 · Skin & Hair</div>
+      <div class="question-text">Do you have excessive acne, especially on the face, chest or back?</div>
+      <div class="question-desc">Persistent acne that doesn't respond well to regular skincare, often linked to hormonal imbalance.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q3', 0, 'Clear skin')"><span class="opt-icon">✨</span><span class="opt-text">Clear skin</span></button>
+        <button class="option-btn" onclick="selectOption('q3', 5, 'Mild acne')"><span class="opt-icon">🔵</span><span class="opt-text">Mild acne</span></button>
+        <button class="option-btn" onclick="selectOption('q3', 10, 'Moderate acne')"><span class="opt-icon">🟡</span><span class="opt-text">Moderate / Frequent</span></button>
+        <button class="option-btn" onclick="selectOption('q3', 15, 'Severe acne')"><span class="opt-icon">🔴</span><span class="opt-text">Severe / Cystic</span></button>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question-card" id="q4">
+      <div class="question-number">Question 4 of 8 · Facial / Body Hair</div>
+      <div class="question-text">Do you notice excessive facial or body hair growth (Hirsutism)?</div>
+      <div class="question-desc">Unwanted hair on chin, upper lip, chest, abdomen or back — a key PCOD indicator.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q4', 0, 'No unusual hair')"><span class="opt-icon">😊</span><span class="opt-text">No unusual hair</span></button>
+        <button class="option-btn" onclick="selectOption('q4', 8, 'Slight increase')"><span class="opt-icon">🙂</span><span class="opt-text">Slight increase</span></button>
+        <button class="option-btn" onclick="selectOption('q4', 15, 'Noticeable growth')"><span class="opt-icon">😐</span><span class="opt-text">Noticeable growth</span></button>
+        <button class="option-btn" onclick="selectOption('q4', 20, 'Significant growth')"><span class="opt-icon">😟</span><span class="opt-text">Significant / Embarrassing</span></button>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="question-card" id="q5">
+      <div class="question-number">Question 5 of 8 · Hair Thinning</div>
+      <div class="question-text">Are you experiencing hair thinning or hair loss on your scalp?</div>
+      <div class="question-desc">Male-pattern hair thinning or significant hair loss (alopecia) associated with hormonal changes.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q5', 0, 'Healthy hair')"><span class="opt-icon">💆</span><span class="opt-text">Healthy hair</span></button>
+        <button class="option-btn" onclick="selectOption('q5', 5, 'Some shedding')"><span class="opt-icon">🙂</span><span class="opt-text">Some shedding</span></button>
+        <button class="option-btn" onclick="selectOption('q5', 10, 'Noticeable thinning')"><span class="opt-icon">😐</span><span class="opt-text">Noticeable thinning</span></button>
+        <button class="option-btn" onclick="selectOption('q5', 15, 'Significant loss')"><span class="opt-icon">😟</span><span class="opt-text">Significant loss</span></button>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="question-card" id="q6">
+      <div class="question-number">Question 6 of 8 · Mood & Mental Health</div>
+      <div class="question-text">How often do you experience mood swings, anxiety, or depression?</div>
+      <div class="question-desc">Hormonal imbalances in PCOD can significantly affect emotional well-being and mental health.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q6', 0, 'Rarely')"><span class="opt-icon">😄</span><span class="opt-text">Rarely / Never</span></button>
+        <button class="option-btn" onclick="selectOption('q6', 5, 'Occasionally')"><span class="opt-icon">😊</span><span class="opt-text">Occasionally</span></button>
+        <button class="option-btn" onclick="selectOption('q6', 10, 'Frequently')"><span class="opt-icon">😔</span><span class="opt-text">Frequently</span></button>
+        <button class="option-btn" onclick="selectOption('q6', 15, 'Always')"><span class="opt-icon">😢</span><span class="opt-text">Always / Severely</span></button>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="question-card" id="q7">
+      <div class="question-number">Question 7 of 8 · Skin Darkening</div>
+      <div class="question-text">Do you notice darkening of skin around neck, armpits, or groin (Acanthosis Nigricans)?</div>
+      <div class="question-desc">Dark, velvety patches of skin, often a sign of insulin resistance which is linked to PCOD.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q7', 0, 'No darkening')"><span class="opt-icon">✅</span><span class="opt-text">No darkening</span></button>
+        <button class="option-btn" onclick="selectOption('q7', 8, 'Slight darkening')"><span class="opt-icon">🔵</span><span class="opt-text">Slight darkening</span></button>
+        <button class="option-btn" onclick="selectOption('q7', 15, 'Moderate patches')"><span class="opt-icon">🟡</span><span class="opt-text">Moderate patches</span></button>
+        <button class="option-btn" onclick="selectOption('q7', 20, 'Clear dark patches')"><span class="opt-icon">🔴</span><span class="opt-text">Clear dark patches</span></button>
+      </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="question-card" id="q8">
+      <div class="question-number">Question 8 of 8 · Family History</div>
+      <div class="question-text">Do you have a family history of PCOD, diabetes, or hormonal disorders?</div>
+      <div class="question-desc">Genetics play a significant role — having a mother or sister with PCOD increases your risk.</div>
+      <div class="options-grid">
+        <button class="option-btn" onclick="selectOption('q8', 0, 'No family history')"><span class="opt-icon">✅</span><span class="opt-text">No family history</span></button>
+        <button class="option-btn" onclick="selectOption('q8', 8, 'Diabetes only')"><span class="opt-icon">🩺</span><span class="opt-text">Diabetes / Thyroid</span></button>
+        <button class="option-btn" onclick="selectOption('q8', 15, 'Suspected PCOD')"><span class="opt-icon">🔵</span><span class="opt-text">Possible PCOD</span></button>
+        <button class="option-btn" onclick="selectOption('q8', 20, 'Confirmed PCOD')"><span class="opt-icon">🔴</span><span class="opt-text">Confirmed PCOD in family</span></button>
+      </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="quiz-nav">
+      <button class="btn btn-secondary" id="quiz-prev-btn" onclick="quizPrev()" style="display:none;">← Previous</button>
+      <div class="step-indicator" id="quiz-step-dots"></div>
+      <button class="btn btn-primary" id="quiz-next-btn" onclick="quizNext()" disabled>Next →</button>
+    </div>
+
+  </div>
+</div>
+<!-- END QUIZ PAGE -->
+
+
+<!-- ===== RESULTS PAGE ===== -->
+<div class="page" id="page-results">
+  <div class="results-container">
+
+    <div style="text-align:center;margin-bottom:36px;">
+      <h2 style="font-size:32px;font-weight:700;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">📊 Your PCOD Risk Assessment</h2>
+      <p style="color:var(--text-light);margin-top:8px;">Based on your symptom responses and cycle data</p>
+    </div>
+
+    <!-- Score Card -->
+    <div class="risk-score-card" id="risk-score-card">
+      <div class="risk-label-top">PCOD RISK PROBABILITY SCORE</div>
+      <div class="score-circle">
+        <svg viewBox="0 0 200 200">
+          <circle class="score-bg" cx="100" cy="100" r="85" stroke-dasharray="534" stroke-dashoffset="0"/>
+          <circle class="score-fill" id="score-arc" cx="100" cy="100" r="85" stroke-dasharray="534" stroke-dashoffset="534"/>
+        </svg>
+        <div class="score-text">
+          <div class="score-num" id="score-num" style="color:var(--primary)">0%</div>
+          <div class="score-pct">Risk Score</div>
+        </div>
+      </div>
+      <div class="risk-badge" id="risk-badge">Calculating...</div>
+      <div class="risk-message" id="risk-message">Complete the PCOD questionnaire to see your personalised risk score.</div>
+      <div style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-primary" onclick="showPage('quiz')">🔄 Retake Assessment</button>
+        <button class="btn btn-secondary" onclick="showPage('tips')">💡 View Health Tips</button>
+      </div>
+    </div>
+
+    <!-- Symptom Breakdown -->
+    <div class="symptoms-card" id="symptom-breakdown" style="display:none;">
+      <h3>📈 Symptom Contribution Breakdown</h3>
+      <div id="symptom-bars"></div>
+    </div>
+
+    <!-- Advice Section -->
+    <div class="advice-section" id="advice-section" style="display:none;">
+      <h3>💊 Personalised Recommendations</h3>
+      <div class="advice-grid" id="advice-grid"></div>
+    </div>
+
+    <!-- Cycle Contribution -->
+    <div id="cycle-risk-contribution" style="display:none;">
+      <div class="alert alert-info" style="margin-bottom:20px;">
+        <span style="font-size:20px;">🔄</span>
+        <div><strong>Cycle Analysis Contribution:</strong> <span id="cycle-risk-text"></span></div>
+      </div>
+    </div>
+
+    <!-- Doctor Card -->
+    <div class="doctor-card">
+      <div class="doctor-icon">👩‍⚕️</div>
+      <div class="doctor-info">
+        <h3>Consult a Gynaecologist</h3>
+        <p>This tool provides a preliminary risk assessment only. For a definitive diagnosis, please consult a qualified gynaecologist or endocrinologist. Early medical intervention can significantly improve outcomes.</p>
+      </div>
+      <button class="btn-doctor" onclick="showToast('🏥 In a real app, this would open a doctor booking system!', 'success')">Book Appointment</button>
+    </div>
+
+  </div>
+</div>
+<!-- END RESULTS PAGE -->
+
+
+<!-- ===== TIPS PAGE ===== -->
+<div class="page" id="page-tips">
+  <div class="tips-container">
+    <div style="text-align:center;margin-bottom:40px;">
+      <h2 style="font-size:32px;font-weight:700;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">💡 Health Tips & Guidance</h2>
+      <p style="color:var(--text-light)">Evidence-based lifestyle recommendations for hormonal balance</p>
+    </div>
+
+    <!-- Alert -->
+    <div class="alert alert-info">
+      <span style="font-size:20px;">ℹ️</span>
+      <div>These tips are general wellness recommendations. Always consult a healthcare professional for personalised medical advice.</div>
+    </div>
+
+    <!-- Diet Tips -->
+    <h3 style="font-size:20px;font-weight:700;margin:30px 0 16px;color:var(--text-dark);">🥗 Diet & Nutrition</h3>
+    <div class="tip-card green">
+      <div class="tip-icon">🥦</div>
+      <div class="tip-content">
+        <h4>Eat a Low Glycaemic Index (GI) Diet</h4>
+        <p>Choose foods that release sugar slowly — whole grains, legumes, non-starchy vegetables. This helps manage insulin levels, which are often elevated in PCOD. Avoid refined sugars, white bread, and processed foods.</p>
+      </div>
+    </div>
+    <div class="tip-card green">
+      <div class="tip-icon">🥑</div>
+      <div class="tip-content">
+        <h4>Include Anti-Inflammatory Foods</h4>
+        <p>Foods rich in omega-3 fatty acids (salmon, flaxseed, walnuts), turmeric, ginger, and berries help reduce chronic inflammation associated with PCOD. Aim for a colourful, varied plate daily.</p>
+      </div>
+    </div>
+    <div class="tip-card green">
+      <div class="tip-icon">💧</div>
+      <div class="tip-content">
+        <h4>Stay Hydrated – Aim for 2–3L Water Daily</h4>
+        <p>Proper hydration helps flush out excess hormones, supports kidney function, and aids in weight management. Replace sugary drinks with water, herbal teas, and infused water.</p>
+      </div>
+    </div>
+
+    <!-- Exercise Tips -->
+    <h3 style="font-size:20px;font-weight:700;margin:30px 0 16px;color:var(--text-dark);">🏃 Exercise & Movement</h3>
+    <div class="tip-card orange">
+      <div class="tip-icon">🚶</div>
+      <div class="tip-content">
+        <h4>30 Minutes of Moderate Exercise Daily</h4>
+        <p>Regular moderate exercise like brisk walking, cycling, or swimming improves insulin sensitivity, helps manage weight, and regulates menstrual cycles. Aim for at least 150 minutes per week of moderate activity.</p>
+      </div>
+    </div>
+    <div class="tip-card orange">
+      <div class="tip-icon">🧘</div>
+      <div class="tip-content">
+        <h4>Practice Yoga & Mindfulness</h4>
+        <p>Yoga poses like Baddha Konasana, Supta Baddha Konasana, and Bharadvajasana are specifically beneficial for PCOD. Yoga reduces cortisol (stress hormone) and supports hormonal balance and emotional well-being.</p>
+      </div>
+    </div>
+    <div class="tip-card orange">
+      <div class="tip-icon">💪</div>
+      <div class="tip-content">
+        <h4>Include Strength Training 2–3x per Week</h4>
+        <p>Building muscle mass improves insulin sensitivity and boosts metabolism, both of which are important for managing PCOD. Start with bodyweight exercises and gradually add resistance.</p>
+      </div>
+    </div>
+
+    <!-- Sleep & Stress -->
+    <h3 style="font-size:20px;font-weight:700;margin:30px 0 16px;color:var(--text-dark);">😴 Sleep & Stress Management</h3>
+    <div class="tip-card blue">
+      <div class="tip-icon">🌙</div>
+      <div class="tip-content">
+        <h4>Prioritise 7–9 Hours of Quality Sleep</h4>
+        <p>Poor sleep disrupts hormonal regulation and increases insulin resistance. Establish a consistent sleep schedule, avoid screens before bed, and create a dark, cool sleeping environment for optimal rest.</p>
+      </div>
+    </div>
+    <div class="tip-card blue">
+      <div class="tip-icon">🧠</div>
+      <div class="tip-content">
+        <h4>Manage Stress with Relaxation Techniques</h4>
+        <p>Chronic stress elevates cortisol, which worsens hormonal imbalance. Practise deep breathing (4-7-8 technique), meditation, journaling, or spend time in nature to effectively manage daily stress levels.</p>
+      </div>
+    </div>
+
+    <!-- Medical -->
+    <h3 style="font-size:20px;font-weight:700;margin:30px 0 16px;color:var(--text-dark);">🩺 Medical Awareness</h3>
+    <div class="tip-card purple">
+      <div class="tip-icon">📋</div>
+      <div class="tip-content">
+        <h4>Track Your Cycle Consistently</h4>
+        <p>Regular period tracking provides valuable data for your doctor. Note cycle length, flow intensity, and symptoms. Consistent tracking over 3–6 months can reveal important patterns that aid diagnosis.</p>
+      </div>
+    </div>
+    <div class="tip-card purple">
+      <div class="tip-icon">👩‍⚕️</div>
+      <div class="tip-content">
+        <h4>When to See a Doctor</h4>
+        <p>Seek medical attention if: cycles are consistently shorter than 21 days or longer than 35 days, you miss 3+ consecutive periods, you experience severe pain, or notice significant changes in hair, skin, or weight. Early diagnosis is key.</p>
+      </div>
+    </div>
+    <div class="tip-card purple">
+      <div class="tip-icon">💊</div>
+      <div class="tip-content">
+        <h4>Know Your Supplements</h4>
+        <p>Inositol (myo-inositol), Vitamin D, Omega-3, and Magnesium have research-backed benefits for PCOD management. However, always consult a healthcare provider before starting any supplement regimen.</p>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <div style="text-align:center;margin-top:40px;padding:40px;background:var(--gradient-soft);border-radius:var(--radius);">
+      <h3 style="font-size:22px;font-weight:700;margin-bottom:10px;">Ready to assess your risk?</h3>
+      <p style="color:var(--text-light);margin-bottom:24px;">Take the PCOD questionnaire for a personalised score</p>
+      <button class="btn btn-primary" onclick="showPage('quiz')">🩺 Take PCOD Quiz</button>
+    </div>
+
+  </div>
+</div>
+<!-- END TIPS PAGE -->
+
+
+<!-- ===== REMINDERS PAGE ===== -->
+<div class="page" id="page-reminders">
+  <div class="reminder-container">
+    <div style="text-align:center;margin-bottom:36px;">
+      <h2 style="font-size:32px;font-weight:700;background:var(--gradient);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent;">🔔 Smart Reminders</h2>
+      <p style="color:var(--text-light)">Never miss tracking your health data again</p>
+    </div>
+
+    <!-- Upcoming Reminders -->
+    <div class="reminder-card" id="upcoming-reminders-card">
+      <h3>📅 Upcoming Events</h3>
+      <div id="upcoming-reminders-list">
+        <p style="color:var(--text-light);font-size:14px;">Log your period data in the Tracker to see upcoming predictions here.</p>
+      </div>
+    </div>
+
+    <!-- Reminder Settings -->
+    <div class="reminder-card">
+      <h3>⚙️ Reminder Settings</h3>
+      <div class="reminder-toggle">
+        <div class="toggle-info">
+          <h4>🩸 Period Start Reminder</h4>
+          <p>Remind me 2 days before expected period</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="rem-period" checked onchange="saveReminders()">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="reminder-toggle">
+        <div class="toggle-info">
+          <h4>🌿 Fertile Window Alert</h4>
+          <p>Notify me when fertile window begins</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="rem-fertile" onchange="saveReminders()">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="reminder-toggle">
+        <div class="toggle-info">
+          <h4>💊 Daily Tracking Reminder</h4>
+          <p>Daily reminder to log symptoms</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="rem-daily" onchange="saveReminders()">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="reminder-toggle">
+        <div class="toggle-info">
+          <h4>📋 PCOD Check-up Reminder</h4>
+          <p>Remind me to retake risk assessment monthly</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="rem-pcod" checked onchange="saveReminders()">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+      <div class="reminder-toggle">
+        <div class="toggle-info">
+          <h4>👩‍⚕️ Doctor Visit Reminder</h4>
+          <p>Quarterly reminder for gynaecologist check-up</p>
+        </div>
+        <label class="toggle-switch">
+          <input type="checkbox" id="rem-doctor" onchange="saveReminders()">
+          <span class="toggle-slider"></span>
+        </label>
+      </div>
+    </div>
+
+    
+    <div class="reminder-card">
+      <h3>⏰ Notification Preferences</h3>
+      <div class="input-row">
+        <div class="input-group">
+          <label>Daily Reminder Time</label>
+          <input type="time" id="reminder-time" value="08:00" onchange="saveReminders()" />
+        </div>
+        <div class="input-group">
+          <label>Advance Notice for Period</label>
+          <select id="reminder-advance" onchange="saveReminders()">
+            <option value="1">1 day before</option>
+            <option value="2" selected>2 days before</option>
+            <option value="3">3 days before</option>
+            <option value="5">5 days before</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="testReminder()">🔔 Test Reminder</button>
+    </div>
+
+    
+    <div class="reminder-card">
+      <h3>📝 Notes & Goals</h3>
+      <div class="input-row">
+        <div class="input-group">
+          <label>Health Goal for this Month</label>
+          <input type="text" id="health-goal" placeholder="e.g., Exercise 3x per week, drink more water..." />
+        </div>
+      </div>
+      <button class="btn btn-primary" onclick="saveGoal()">💾 Save Goal</button>
+      <div id="saved-goal" style="margin-top:16px;display:none;">
+        <div class="alert alert-success">
+          <span>🎯</span>
+          <div>Goal: <strong id="goal-text"></strong></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="toast" id="toast">
+  <span id="toast-icon">✅</span>
+  <span id="toast-text">Message</span>
+</div>
+<footer>
+  <p>Made with 💕 by <span>Shreya, Shruthi & Soumya</span> · WE – Smart Period Tracker with PCOD Risk Detection</p>
+  <p style="margin-top:6px;font-size:12px;opacity:0.6;">⚠️ This app provides wellness guidance only and is not a substitute for professional medical advice.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
